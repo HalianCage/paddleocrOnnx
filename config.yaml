@@ -8,6 +8,6 @@ engine:
       input_shape: [3, 32, 320]
       dict_path: ./dict/ppocrv5_dict.txt
 visualize:
-  font_path: fonts/simfang.ttf
+  font_path: fonts/Noto-Sans-CJK-Regular.otf
   save_dir: output
   box_thickness: 2
